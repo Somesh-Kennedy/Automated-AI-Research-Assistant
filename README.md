@@ -1,7 +1,7 @@
 # Automated AI Research Assistant
 
 Give it a research topic. It pulls **~100 papers from arXiv**, **clusters them into themes**, and two CrewAI agents turn
-those themes into a structured, referenced summary.
+those themes into a structured, referenced summary
 
 ```
 topic ─► arXiv API (paginated, 50 per request, 3 s apart) ─► TF-IDF ─► LSA (10 dims) ─► K-Means (k by silhouette)
